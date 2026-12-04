@@ -32,8 +32,8 @@ Screens to capture and their status. Where a shot is used lives in `posts/<post>
 - [x] `canvas/04-pen-stroke.png`: a freehand pen stroke drawn around an element of the frame, pen tool active.
 - [x] `canvas/05-comments-panel.png`: the Comments panel open with one comment and its Send, Edit and Delete buttons.
 - [x] `canvas/06-png-export.png`: the notice after exporting, "Exported 1 frame to canvases/canvas.export", and the PNG listed in the files panel.
-- [x] `settings/02-run-without-asking.png`: a demo project's settings, Workspaces pane, with the Run commands without asking switch for the orchestrator visible (off). NEEDED BY Thu 19/11 08:00
-- [ ] `transcript/03-tasks-sheet.png`: RETAKE: captured without the window shadow, not through shot.sh (docs guide). the background tasks list with Running and Finished sections and the Clear button, and a finished command's sheet open with status, type, duration, command and output. Demo project. NEEDED BY Sat 21/11 08:00
+- [x] `settings/02-run-without-asking.png`: a demo project's settings, Workspaces pane, with the Run commands without asking switch for the orchestrator visible (on, the app's default). NEEDED BY Thu 19/11 08:00
+- [x] `transcript/03-tasks-sheet.png`: the background tasks list with Running and Finished sections and the Clear button, and a finished command's sheet open with status, type, duration, command and output. Demo project. NEEDED BY Sat 21/11 08:00
 - [x] `transcript/04-held-quotes.png`: three quotes from one answer held as cards above the composer, with a question typed below them. Demo project.
 - [x] `transcript/05-paste-shape.png`: a selection across a list and a code block pasted into the composer, keeping the list numbers and code lines. Demo project.
 - [x] `workspaces/03-orchestrator-sidebar.png`: a demo project in the sidebar with its orchestrator as the first row (accent connected-points glyph) and the workspaces it started indented under it (68a72b2).
@@ -61,3 +61,33 @@ Screens to capture and their status. Where a shot is used lives in `posts/<post>
 - [x] `settings/04-model-presets.png`: the model presets settings with two named demo presets.
 - [x] `browser/02-chat-and-browser.png`: a chat on the left and a browser on the right, split in the same workspace, with the changed files beside them (replaces the resized site image app-browser).
 - [x] `terminal/01-terminal-tab.png`: a terminal tab next to two chats and All changes, showing `git status --short --branch` for the workspace branch and the changed files on the right (replaces the resized site image app-terminal).
+
+## Batch 23/11 to 6/12
+
+- [x] `release-1-3/01-agents.png`: Settings > Agents on 1.3.x with every agent (Claude Code, Codex, Grok, Antigravity, Cursor, OpenCode) and demo accounts only; the Claude in Chrome switch visible on the Claude Code row. NEEDED BY Sat 28/11 20:00
+- [x] `release-1-3/02-git-hosting.png`: Settings > Git Hosting pane (#655) with a demo GitHub account and a demo Bitbucket account for a profile. NEEDED BY Sat 28/11 20:00
+- [ ] `bitbucket/01-pr-bar.png`: A workspace on a demo Bitbucket Cloud repository: the pull request bar with its Pipelines build status and the merge button with a strategy. Demo account only. NEEDED BY Wed 02/12 20:00
+- [ ] `antigravity/01-chat.png`: A chat with the Antigravity CLI agent on a demo project, its model menu open. Demo account only. NEEDED BY Thu 03/12 20:00
+- [ ] `workspaces/04-starting-points.png`: The new workspace sheet on a demo project with the starting point suggestions under the composer: a pull request waiting on the owner, an assigned issue and recent branches (#603). Demo data. NEEDED BY Wed 09/12 20:00
+- [x] `transcript/06-confirm-invisible.png`: An orchestrator chat on a demo project: the native alert after pressing Run on a writing command that contains a zero-width joiner (the transcript strips a zero-width space before it reaches the button), showing the command with the character spelled out, its folder, the warning and the count (#629). NEEDED BY Thu 03/12 20:00
+
+## Weekly check 20/11 (develop, 13/11 to 20/11)
+
+- [ ] `search/01-quick-search.png`: the quick search panel opened from Preview with the quick search scenario, searching "lamp": the scope segmented picker, workspace and transcript results across two demo projects, a profile row, a command with its shortcut, and the footer keys. Highlighted row on the accent (#688, fa9cad0, 134d26d).
+- [ ] `terminal/01-ansi-dark.png`: a workspace terminal in a dark window running a command that prints all 16 ANSI colours (e.g. a small colour test loop), every colour readable and blue a real blue (#628).
+- [ ] `terminal/02-ansi-light.png`: the same colour test in a light window, showing the terminal now follows its own appearance (#628).
+- [ ] `transcript/07-chapters.png`: a demo chat with two or three messages pinned as chapters, the bookmark button at the top right of the pane open and listing them in order (#604).
+- [ ] `transcript/08-fork-from-here.png`: a message's menu open with Pin as chapter and Fork from here, and (if possible in one shot) the new forked tab next to the source tab with the same title. Demo project (#604).
+- [ ] `agent/05-account-divider.png`: a demo chat that switched between two accounts of the same provider, the divider naming the account it continued with (e.g. "Continued with Claude Code · ada@lovelace.dev"). Demo accounts only (#601).
+- [ ] `profiles/07-reachable-setting.png`: Profile Settings with the "Reachable from other profiles" switch and its caveat, plus (separate shot is fine) the owner's card for a profile_list call from a workspace chat listing the open demo profiles (59d4893, 7c05def).
+- [ ] `git/05-ci-jobs-running.png`: the pull request bar on a demo GitHub repository while checks run, naming the jobs in progress and how many are queued (#597).
+- [ ] `lessons/02-conventional-squash.png`: lesson "1.3.0 lost its features in the changelog": Ghostty with `git log --oneline` showing squash subjects that are not conventional commits next to the merge step now asking for a conventional title (or the CI check refusing a non-conventional PR title). Demo repo, no real PR data (80a2e53, 1e337af, bb5fe25).
+
+## Batch 12/12 - 25/12
+
+- [ ] `terminal/01-ansi-dark.png`: a workspace terminal in dark appearance printing all 16 ANSI colours (e.g. a colour test script or `ls --color` plus `git log --graph --color` on the demo repo), all readable (#628). NEEDED BY Sun 13/12 20:00
+- [ ] `terminal/02-ansi-light.png`: the same terminal and output in light appearance (#628). NEEDED BY Sun 13/12 20:00
+- [ ] `search/01-quick-search.png`: the quick search panel open over a demo project with a query typed: segmented scope picker, a highlighted row in the accent colour, and the footer keys with the escape glyph (#688). NEEDED BY Tue 15/12 20:00
+- [ ] `settings/03-grok-account.png`: Settings > Agents on a profile with its own demo Grok account signed in (email and name shown), next to Claude Code and Codex. Demo accounts only. NEEDED BY Thu 17/12 20:00
+- [ ] `menu-bar/01-compact.png`: the menu bar usage popover in its compact layout (#555) with demo readings: one card per provider, one line per limit, a folded provider with +N more. Use the menu-bar-compact.json scenario. NEEDED BY Sun 20/12 20:00
+- [ ] `inspector/01-side-conversation.png`: a demo chat with a side conversation open in the inspector (#559), a short question and answer in it, the main transcript next to it. English only. NEEDED BY Thu 24/12 20:00
