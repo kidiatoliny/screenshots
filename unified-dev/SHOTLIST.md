@@ -91,3 +91,9 @@ Screens to capture and their status. Where a shot is used lives in `posts/<post>
 - [ ] `settings/03-grok-account.png`: Settings > Agents on a profile with its own demo Grok account signed in (email and name shown), next to Claude Code and Codex. Demo accounts only. NEEDED BY Thu 17/12 20:00
 - [ ] `menu-bar/01-compact.png`: the menu bar usage popover in its compact layout (#555) with demo readings: one card per provider, one line per limit, a folded provider with +N more. Use the menu-bar-compact.json scenario. NEEDED BY Sun 20/12 20:00
 - [ ] `inspector/01-side-conversation.png`: a demo chat with a side conversation open in the inspector (#559), a short question and answer in it, the main transcript next to it. English only. NEEDED BY Thu 24/12 20:00
+
+## Weekly check 04/12 (develop, 26/11 to 04/12)
+
+- [ ] `inspector/02-pull-request-tab.png`: the inspector's new Pull request tab (between Tasks and Checks) on a demo workspace whose pull request an agent opened: the Opened by section naming the agent, model, chat and workspace, and Tests the agents ran listing `swift test` as Passed with when it ran and how many times. Demo project only (#712, ee2c068, 334bd7f).
+- [ ] `inspector/03-tests-not-seen.png`: the same tab on a second demo pull request with a failed run, a run whose exit was hidden (e.g. `swift test | tail` without pipefail, shown without a result) and a run marked stale because it started before the branch's last commit. If easier, the `--pull-request-provenance-probe` render of that case (#712, 2f1c44f, 564ea48).
+- [ ] `lessons/03-tested-nothing.png`: lesson "a green exit is not a passing test": Ghostty on a demo project running `vendor/bin/phpunit --filter nothing` (prints "No tests executed!", exit 0) and `npx jest -t nothing` (all skipped, exit 0), next to the Pull request tab showing those runs as not seen instead of Passed. Demo repo only (5dea029, cdbf8ff, f3d09d2).
