@@ -20,4 +20,4 @@ Not shot yet: the Lock Screen Live Activity, the Dynamic Island, the Home Screen
 
 ## Batch 12/12 - 25/12
 
-- [ ] `trip/03-live-activity.png`: iPhone simulator Lock Screen (and, if possible, 04-dynamic-island.png) with a demo Akira Hodos trip running as a Live Activity. NEEDED BY Thu 17/12 20:00
+- [x] `trip/03-live-activity.png`: iPhone simulator Lock Screen (and, if possible, 04-dynamic-island.png) with a demo Akira Hodos trip running as a Live Activity. NEEDED BY Thu 17/12 20:00
