@@ -73,7 +73,7 @@ Screens to capture and their status. Where a shot is used lives in `posts/<post>
 
 ## Weekly check 20/11 (develop, 13/11 to 20/11)
 
-- [ ] `search/01-quick-search.png`: the quick search panel opened from Preview with the quick search scenario, searching "lamp": the scope segmented picker, workspace and transcript results across two demo projects, a profile row, a command with its shortcut, and the footer keys. Highlighted row on the accent (#688, fa9cad0, 134d26d).
+- [x] `search/01-quick-search.png`: the quick search panel opened from Preview with the quick search scenario, searching "lamp": the scope segmented picker, workspace and transcript results across two demo projects, a profile row, a command with its shortcut, and the footer keys. Highlighted row on the accent (#688, fa9cad0, 134d26d).
 - [x] `terminal/01-ansi-dark.png`: a workspace terminal in a dark window running a command that prints all 16 ANSI colours (e.g. a small colour test loop), every colour readable and blue a real blue (#628).
 - [x] `terminal/02-ansi-light.png`: the same colour test in a light window, showing the terminal now follows its own appearance (#628).
 - [ ] `transcript/07-chapters.png`: a demo chat with two or three messages pinned as chapters, the bookmark button at the top right of the pane open and listing them in order (#604).
@@ -87,7 +87,7 @@ Screens to capture and their status. Where a shot is used lives in `posts/<post>
 
 - [x] `terminal/01-ansi-dark.png`: a workspace terminal in dark appearance printing all 16 ANSI colours (e.g. a colour test script or `ls --color` plus `git log --graph --color` on the demo repo), all readable (#628). NEEDED BY Sun 13/12 20:00
 - [x] `terminal/02-ansi-light.png`: the same terminal and output in light appearance (#628). NEEDED BY Sun 13/12 20:00
-- [ ] `search/01-quick-search.png`: the quick search panel open over a demo project with a query typed: segmented scope picker, a highlighted row in the accent colour, and the footer keys with the escape glyph (#688). NEEDED BY Tue 15/12 20:00
+- [x] `search/01-quick-search.png`: the quick search panel open over a demo project with a query typed: segmented scope picker, a highlighted row in the accent colour, and the footer keys with the escape glyph (#688). NEEDED BY Tue 15/12 20:00
 - [ ] `settings/03-grok-account.png`: Settings > Agents on a profile with its own demo Grok account signed in (email and name shown), next to Claude Code and Codex. Demo accounts only. NEEDED BY Thu 17/12 20:00
 - [ ] `menu-bar/01-compact.png`: the menu bar usage popover in its compact layout (#555) with demo readings: one card per provider, one line per limit, a folded provider with +N more. Use the menu-bar-compact.json scenario. NEEDED BY Sun 20/12 20:00
 - [ ] `inspector/01-side-conversation.png`: a demo chat with a side conversation open in the inspector (#559), a short question and answer in it, the main transcript next to it. English only. NEEDED BY Thu 24/12 20:00
