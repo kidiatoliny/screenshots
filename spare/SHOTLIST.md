@@ -31,5 +31,5 @@ For `kidiatoliny/spare-landing-page`. Each shot in dark (theme A) and light (the
 - [x] `landing/02-space-dark.png`, `landing/02-space-light.png`: Space (`-route space`) opened on the demo home folder, the treemap of Library, Movies, Code, Pictures…
 - [x] `landing/03-reasons-dark.png`, `landing/03-reasons-light.png`: node_modules (`-route nodeModules`): the stale projects pre-selected, each with its "Last commit …" reason, and the two active ones left unticked.
 - [x] `landing/04-xcode-dark.png`, `landing/04-xcode-light.png`: Xcode (`-route xcode`): DerivedData and DeviceSupport selected, the simulator runtime shown as report-only, Archives as check-first.
-- [ ] `landing/05-menubar-dark.png`, `landing/05-menubar-light.png`: the menu bar panel (`-previewMenuBar YES`) with the disk gauge and the categories.
+- [x] `landing/05-menubar-dark.png`, `landing/05-menubar-light.png`: the menu bar panel (`-previewMenuBar YES`) with the disk gauge and the categories.
 - [x] Optional `landing/06-overview-pt-dark.png`: shot 01 with `-language pt-PT`, for a Portuguese version of the page.
