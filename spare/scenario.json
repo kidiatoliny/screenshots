@@ -1,0 +1,91 @@
+{
+  "disk": { "name": "Macintosh HD", "total": "994.7 GB", "free": "148.2 GB" },
+  "docker": "running",
+  "lastScanMinutesAgo": 2,
+  "items": [
+    { "category": "xcode", "name": "DerivedData", "kind": "DerivedData", "location": "~/Library/Developer/Xcode", "path": "/Users/demo/Library/Developer/Xcode/DerivedData", "size": "24.6 GB", "reason": "Build data — Xcode rebuilds it" },
+    { "category": "xcode", "name": "iOS DeviceSupport", "kind": "iOS DeviceSupport", "location": "~/Library/Developer/Xcode", "path": "/Users/demo/Library/Developer/Xcode/iOS DeviceSupport", "size": "9.3 GB", "reason": "Debug symbols — copied again when you connect the device" },
+    { "category": "xcode", "name": "iOS 17.5", "kind": "Simulator runtime", "location": "/Library/Developer/CoreSimulator", "path": "/Library/Developer/CoreSimulator/Volumes/iOS_21F79", "size": "7.9 GB", "reason": "Simulator runtime — Xcode can download it again", "reportOnly": true },
+    { "category": "xcode", "name": "Archives", "kind": "Xcode", "location": "~/Library/Developer/Xcode", "path": "/Users/demo/Library/Developer/Xcode/Archives", "size": "3.1 GB", "reason": "Your build archives — check before removing", "checkFirst": true },
+
+    { "category": "nodeModules", "name": "atlas-web", "kind": "node_modules · pnpm", "location": "~/Code/atlas-web", "path": "/Users/demo/Code/atlas-web/node_modules", "size": "1.8 GB", "lastActivityDaysAgo": 212, "stale": true },
+    { "category": "nodeModules", "name": "harbor-dashboard", "kind": "node_modules · npm", "location": "~/Code/harbor-dashboard", "path": "/Users/demo/Code/harbor-dashboard/node_modules", "size": "1.4 GB", "lastActivityDaysAgo": 160, "stale": true },
+    { "category": "nodeModules", "name": "lumen-docs", "kind": "node_modules · bun", "location": "~/Code/lumen-docs", "path": "/Users/demo/Code/lumen-docs/node_modules", "size": "962 MB", "lastActivityDaysAgo": 121, "stale": true },
+    { "category": "nodeModules", "name": "orbit-app", "kind": "node_modules · pnpm", "location": "~/Code/orbit-app", "path": "/Users/demo/Code/orbit-app/node_modules", "size": "1.1 GB", "lastActivityDaysAgo": 2 },
+    { "category": "nodeModules", "name": "pixel-kit", "kind": "node_modules · npm", "location": "~/Code/pixel-kit", "path": "/Users/demo/Code/pixel-kit/node_modules", "size": "540 MB", "lastActivityDaysAgo": 9 },
+
+    { "category": "buildArtifacts", "name": "atlas-api", "kind": "target · cargo", "location": "~/Code/atlas-api", "path": "/Users/demo/Code/atlas-api/target", "size": "6.2 GB", "lastActivityDaysAgo": 98, "stale": true },
+    { "category": "buildArtifacts", "name": "harbor-ios", "kind": ".build · swift", "location": "~/Code/harbor-ios", "path": "/Users/demo/Code/harbor-ios/.build", "size": "2.4 GB", "lastActivityDaysAgo": 5 },
+
+    { "category": "docker", "name": "Unused images", "kind": "images", "location": "14.2 GB total · docker image prune", "path": "/docker/images", "size": "8.7 GB", "reason": "Cache — downloads again when needed", "command": ["docker", "image", "prune", "-a", "-f"] },
+    { "category": "docker", "name": "Build cache", "kind": "build cache", "location": "4.9 GB total · docker builder prune", "path": "/docker/build-cache", "size": "4.9 GB", "reason": "Cache — rebuilt when needed", "command": ["docker", "builder", "prune", "-f"] },
+    { "category": "docker", "name": "Stopped containers", "kind": "containers", "location": "640 MB total · docker container prune", "path": "/docker/containers", "size": "640 MB", "command": ["docker", "container", "prune", "-f"] },
+
+    { "category": "packageCaches", "name": "Homebrew", "kind": "Caches", "location": "~/Library/Caches", "path": "/Users/demo/Library/Caches/Homebrew", "size": "3.6 GB", "reason": "Cache — downloads again when needed" },
+    { "category": "packageCaches", "name": "pnpm store", "kind": "Caches", "location": "~/Library/pnpm", "path": "/Users/demo/Library/pnpm/store", "size": "2.9 GB", "reason": "Cache — downloads again when needed" },
+    { "category": "packageCaches", "name": "CocoaPods", "kind": "Caches", "location": "~/Library/Caches", "path": "/Users/demo/Library/Caches/CocoaPods", "size": "1.2 GB", "reason": "Cache — downloads again when needed" },
+
+    { "category": "appCaches", "name": "Google Chrome", "kind": "App cache", "location": "~/Library/Caches", "path": "/Users/demo/Library/Caches/Google/Chrome", "size": "2.7 GB", "reason": "Cache — the app rebuilds it" },
+    { "category": "appCaches", "name": "Spotify", "kind": "App cache", "location": "~/Library/Caches", "path": "/Users/demo/Library/Caches/com.spotify.client", "size": "1.9 GB", "reason": "Cache — the app rebuilds it" },
+    { "category": "appCaches", "name": "Figma", "kind": "App cache", "location": "~/Library/Caches", "path": "/Users/demo/Library/Caches/com.figma.Desktop", "size": "820 MB", "reason": "Cache — the app rebuilds it" },
+    { "category": "appCaches", "name": "Visual Studio Code", "kind": "App cache", "location": "~/Library/Caches", "path": "/Users/demo/Library/Caches/com.microsoft.VSCode.ShipIt", "size": "410 MB", "reason": "Cache — the app rebuilds it" },
+
+    { "category": "messengerCaches", "name": "Slack", "kind": "Group Container cache", "location": "~/Library/Containers", "path": "/Users/demo/Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Caches", "size": "1.3 GB", "reason": "Cache — rebuilt when needed" },
+    { "category": "messengerCaches", "name": "WhatsApp media", "kind": "Group Container cache", "location": "~/Library/Group Containers", "path": "/Users/demo/Library/Group Containers/group.net.whatsapp.WhatsApp.shared/Media", "size": "2.2 GB", "reason": "Cache — downloads again when you open a chat" },
+
+    { "category": "logs", "name": "DiagnosticReports", "kind": "~/Library/Logs", "location": "~/Library/Logs", "path": "/Users/demo/Library/Logs/DiagnosticReports", "size": "310 MB", "reason": "Diagnostic log — apps write new ones" },
+
+    { "category": "downloads", "name": "Xcode_26.dmg", "kind": "Disk image", "location": "~/Downloads", "path": "/Users/demo/Downloads/Xcode_26.dmg", "size": "11.8 GB", "lastActivityDaysAgo": 180, "stale": true },
+    { "category": "downloads", "name": "Figma-installer.dmg", "kind": "Disk image", "location": "~/Downloads", "path": "/Users/demo/Downloads/Figma-installer.dmg", "size": "290 MB", "lastActivityDaysAgo": 64, "stale": true },
+
+    { "category": "largeFiles", "name": "launch-film-master.mov", "kind": "Video", "location": "~/Movies/Launch", "path": "/Users/demo/Movies/Launch/launch-film-master.mov", "size": "28.4 GB", "lastActivityDaysAgo": 300, "stale": true },
+    { "category": "largeFiles", "name": "ubuntu-24.04-arm64.iso", "kind": "Disk image", "location": "~/Downloads", "path": "/Users/demo/Downloads/ubuntu-24.04-arm64.iso", "size": "3.1 GB", "lastActivityDaysAgo": 220, "stale": true },
+    { "category": "largeFiles", "name": "photo-library-backup.zip", "kind": "Archive", "location": "~/Documents/Backups", "path": "/Users/demo/Documents/Backups/photo-library-backup.zip", "size": "17.6 GB", "lastActivityDaysAgo": 410, "stale": true }
+  ],
+  "tree": { "name": "Macintosh HD", "path": "/", "size": "846.5 GB", "children": [
+    { "name": "demo", "path": "/Users/demo", "size": "512.4 GB", "children": [
+      { "name": "Library", "path": "/Users/demo/Library", "size": "164.2 GB", "children": [
+        { "name": "Developer", "path": "/Users/demo/Library/Developer", "size": "61.8 GB", "files": 410000 },
+        { "name": "Caches", "path": "/Users/demo/Library/Caches", "size": "21.3 GB", "files": 88000 },
+        { "name": "Containers", "path": "/Users/demo/Library/Containers", "size": "34.6 GB", "files": 120000 },
+        { "name": "Application Support", "path": "/Users/demo/Library/Application Support", "size": "46.5 GB", "files": 96000 }
+      ] },
+      { "name": "Movies", "path": "/Users/demo/Movies", "size": "118.7 GB", "children": [
+        { "name": "Launch", "path": "/Users/demo/Movies/Launch", "size": "74.2 GB", "children": [
+          { "name": "launch-film-master.mov", "path": "/Users/demo/Movies/Launch/launch-film-master.mov", "kind": "video", "size": "28.4 GB", "files": 1 },
+          { "name": "b-roll", "path": "/Users/demo/Movies/Launch/b-roll", "size": "45.8 GB", "files": 140 }
+        ] },
+        { "name": "Final Cut", "path": "/Users/demo/Movies/Final Cut", "kind": "bundle", "size": "44.5 GB", "files": 2100 }
+      ] },
+      { "name": "Code", "path": "/Users/demo/Code", "size": "86.3 GB", "children": [
+        { "name": "atlas-api", "path": "/Users/demo/Code/atlas-api", "size": "14.1 GB", "files": 61000 },
+        { "name": "atlas-web", "path": "/Users/demo/Code/atlas-web", "size": "9.6 GB", "files": 182000 },
+        { "name": "harbor-ios", "path": "/Users/demo/Code/harbor-ios", "size": "12.8 GB", "files": 44000 },
+        { "name": "harbor-dashboard", "path": "/Users/demo/Code/harbor-dashboard", "size": "6.3 GB", "files": 97000 },
+        { "name": "orbit-app", "path": "/Users/demo/Code/orbit-app", "size": "5.2 GB", "files": 75000 },
+        { "name": "other projects", "kind": "smallFiles", "size": "38.3 GB", "files": 410000 }
+      ] },
+      { "name": "Pictures", "path": "/Users/demo/Pictures", "size": "72.9 GB", "children": [
+        { "name": "Photos Library.photoslibrary", "path": "/Users/demo/Pictures/Photos Library.photoslibrary", "kind": "bundle", "size": "68.4 GB", "files": 42000 },
+        { "name": "Screenshots", "path": "/Users/demo/Pictures/Screenshots", "kind": "image", "size": "4.5 GB", "files": 3800 }
+      ] },
+      { "name": "Documents", "path": "/Users/demo/Documents", "size": "41.6 GB", "children": [
+        { "name": "Backups", "path": "/Users/demo/Documents/Backups", "kind": "archive", "size": "24.1 GB", "files": 12 },
+        { "name": "Design", "path": "/Users/demo/Documents/Design", "kind": "document", "size": "17.5 GB", "files": 2600 }
+      ] },
+      { "name": "Downloads", "path": "/Users/demo/Downloads", "size": "28.7 GB", "children": [
+        { "name": "Xcode_26.dmg", "path": "/Users/demo/Downloads/Xcode_26.dmg", "kind": "diskImage", "size": "11.8 GB", "files": 1 },
+        { "name": "ubuntu-24.04-arm64.iso", "path": "/Users/demo/Downloads/ubuntu-24.04-arm64.iso", "kind": "diskImage", "size": "3.1 GB", "files": 1 },
+        { "name": "other files", "kind": "smallFiles", "size": "13.8 GB", "files": 940 }
+      ] }
+    ] },
+    { "name": "Applications", "path": "/Applications", "size": "92.4 GB", "children": [
+      { "name": "Xcode.app", "path": "/Applications/Xcode.app", "kind": "app", "size": "38.2 GB", "files": 1 },
+      { "name": "Final Cut Pro.app", "path": "/Applications/Final Cut Pro.app", "kind": "app", "size": "6.4 GB", "files": 1 },
+      { "name": "other apps", "kind": "smallFiles", "size": "47.8 GB", "files": 120 }
+    ] },
+    { "name": "System & macOS", "kind": "system", "size": "214.6 GB" },
+    { "name": "Library", "path": "/Library", "size": "27.1 GB", "files": 150000 }
+  ] },
+  "spaceFocus": "/Users/demo"
+}
