@@ -27,9 +27,9 @@ open -n build/Spare.app --args -scenario ~/kidiatoliny/screenshots/spare/scenari
 
 For `kidiatoliny/spare-landing-page`. Each shot in dark (theme A) and light (theme B), same framing.
 
-- [ ] `landing/01-overview-dark.png`, `landing/01-overview-light.png`: Overview right after the scan, with the reclaimable total and the categories.
-- [ ] `landing/02-space-dark.png`, `landing/02-space-light.png`: Space (`-route space`) opened on the demo home folder, the treemap of Library, Movies, Code, Pictures…
-- [ ] `landing/03-reasons-dark.png`, `landing/03-reasons-light.png`: node_modules (`-route nodeModules`): the stale projects pre-selected, each with its "Last commit …" reason, and the two active ones left unticked.
-- [ ] `landing/04-xcode-dark.png`, `landing/04-xcode-light.png`: Xcode (`-route xcode`): DerivedData and DeviceSupport selected, the simulator runtime shown as report-only, Archives as check-first.
+- [x] `landing/01-overview-dark.png`, `landing/01-overview-light.png`: Overview right after the scan, with the reclaimable total and the categories.
+- [x] `landing/02-space-dark.png`, `landing/02-space-light.png`: Space (`-route space`) opened on the demo home folder, the treemap of Library, Movies, Code, Pictures…
+- [x] `landing/03-reasons-dark.png`, `landing/03-reasons-light.png`: node_modules (`-route nodeModules`): the stale projects pre-selected, each with its "Last commit …" reason, and the two active ones left unticked.
+- [x] `landing/04-xcode-dark.png`, `landing/04-xcode-light.png`: Xcode (`-route xcode`): DerivedData and DeviceSupport selected, the simulator runtime shown as report-only, Archives as check-first.
 - [ ] `landing/05-menubar-dark.png`, `landing/05-menubar-light.png`: the menu bar panel (`-previewMenuBar YES`) with the disk gauge and the categories.
-- [ ] Optional `landing/06-overview-pt-dark.png`: shot 01 with `-language pt-PT`, for a Portuguese version of the page.
+- [x] Optional `landing/06-overview-pt-dark.png`: shot 01 with `-language pt-PT`, for a Portuguese version of the page.
