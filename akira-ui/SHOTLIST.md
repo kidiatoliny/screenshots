@@ -18,3 +18,10 @@ Screens to capture and their status. Build or open it from an up-to-date main, d
 - [x] `data-table/01-row-actions.png`: The data table with the row actions menu open and the pagination and rows-per-page controls visible, built from main. Optional `data-table/02-accessibility.png`: the browser accessibility inspector showing the named controls.
 - [x] `tour/01-product-tour.png`: A product tour step from the blocks open over a demo page (the tour popover with its step counter and Next button).
 - [x] `tour/02-last-step.png`: The same tour on its last step, "2 of 2" with Previous and Done.
+
+## Weekly check 01/01 (main, 24/12 to 01/01)
+
+Build the docs site locally from main (these fixes may not be on ui.akira-io.com yet).
+
+- [ ] `spacing/01-card-padding-sizes.png`: the Card page (or a demo page) with three cards side by side at padding sm, md and lg, each with the same inset on all four sides (before the fix sm was 16 by 24 and lg 32 by 24) (#309, eb717a2).
+- [ ] `spacing/02-stacked-labels.png`: lesson "an inline label ignores space-y": a settings block (SettingsField / ToggleRow) in a small card, each label on its own line with the declared gap to its control and the field flush with the card's margin; browser inspector open on one label showing it is a block element (#309, 62932e1, e60e4df).
